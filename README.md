@@ -1,7 +1,7 @@
 # AdGuard Home - List
 
 ![](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/westridaz/AdGuard-Home-List/gh-pages/badge-allow.json&style=for-the-badge&logo=firefox) 
-![](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/westridazn/AdGuard-Home-List/gh-pages/badge-block.json&style=for-the-badge&logo=AdBlock) 
+![](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/westridaz/AdGuard-Home-List/gh-pages/badge-block.json&style=for-the-badge&logo=AdBlock) 
 
 Varied and carefully selected filter lists and consolidates for use in [AdGuard Home](https://ealen.dev/posts/raspberry/dns-sinkhole/). (Updated every day at 4 AM)
 
